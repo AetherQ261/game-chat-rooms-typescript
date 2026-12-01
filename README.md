@@ -36,3 +36,8 @@ Above is the happy path. The production checklist: The details below apply to Ga
 
 **Game Chat Rooms Typescript: Realtime**
 - **Game Chat Rooms Typescript:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `npx tsx` and the key. `src/chat_room.test.ts` wraps `realtime.channel.create` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a game chat example that is the entire dependency story.
